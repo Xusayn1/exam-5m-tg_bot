@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-01-30 20:02+0500\n"
-"PO-Revision-Date: 2026-01-30 19:36+0500\n"
+"POT-Creation-Date: 2026-01-31 20:36+0500\n"
+"PO-Revision-Date: 2026-01-31 20:36+0500\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: uz\n"
 "Language-Team: uz <LL@li.org>\n"
@@ -20,53 +20,53 @@ msgstr ""
 
 #: handlers/start.py:18
 msgid "🌏 Please select the language that you want"
-msgstr "🌏 Iltimos o'zingizga qulay tilni tanlang"
+msgstr ""
 
 #: handlers/start.py:22
 msgid "Hello welcome back, "
-msgstr "Salom xush kelibsiz, "
+msgstr ""
 
-#: handlers/start.py:30
+#: handlers/start.py:33
 msgid "Please enter your full name"
-msgstr "Iltimos, to‘liq ismingizni kiriting"
+msgstr ""
 
-#: handlers/start.py:39
+#: handlers/start.py:42
 msgid "👇 Please enter your phone number by button on the below"
-msgstr "👇 Quyidagi tugma orqali telefon raqamingizni kiriting"
+msgstr ""
 
-#: handlers/start.py:48
+#: handlers/start.py:51
 msgid "👇 Please enter your location by button on the below"
-msgstr "👇 Quyidagi tugma orqali joylashuvingizni kiriting"
-
-#: handlers/start.py:62
-msgid "✅ Successfully registered"
-msgstr "✅ Muvaffaqiyatli ro‘yxatdan o‘tdingiz"
+msgstr ""
 
 #: handlers/start.py:65
+msgid "✅ Successfully registered"
+msgstr ""
+
+#: handlers/start.py:68
 msgid "❌ Something went wrong, please try again later"
-msgstr "❌ Nimadir xato ketdi, iltimos keyinroq qayta urinib ko‘ring"
+msgstr ""
 
 #: keybaords/default/user.py:7
 msgid "☎️ Share phone number"
-msgstr "☎️ Telefon raqamni ulashish"
+msgstr ""
 
 #: keybaords/default/user.py:15
 msgid "📍 Share my location"
-msgstr "📍 Lokatsiyani ulashish"
+msgstr ""
 
 #: keybaords/default/user.py:24
 msgid "🎓 Courses"
-msgstr "🎓 Kurslar"
+msgstr ""
 
 #: keybaords/default/user.py:25
 msgid "🎉 Events"
-msgstr "🎉 Tadbirlar"
+msgstr ""
 
 #: keybaords/default/user.py:28
 msgid "☎️ Contacts"
-msgstr "☎️ Kontaktlar"
+msgstr ""
 
 #: keybaords/default/user.py:29
 msgid "⚙️ Settings"
-msgstr "⚙️ Sozlamalar"
+msgstr ""
 

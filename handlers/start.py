@@ -2,13 +2,37 @@ from aiogram import Router, types, F
 from aiogram.filters import Command
 from aiogram.fsm.context import FSMContext
 from aiogram.types import ReplyKeyboardRemove
-
+from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 from keybaords.default.user import share_contact, share_location, user_main_menu
 from keybaords.inline.user import languages
 from states.user import RegisterState
 from utils.queries.users import get_user, add_user, update_user
 
 router = Router()
+
+
+user_lang = {}
+
+lang_kb = ReplyKeyboardMarkup(
+    keyboard=[
+        [KeyboardButton(text="🇷🇺 RU"), KeyboardButton(text="🇺🇸 EN"), KeyboardButton(text="🇺🇿 UZ")]
+    ],
+    resize_keyboard=True
+)
+
+@router.message(Command("start"))
+async def start_handler(message: types.Message):
+    await message.answer("Tilni tanlang:", reply_markup=lang_kb)
+
+@router.message(lambda m: m.text in ["🇷🇺 RU", "🇺🇸 EN", "🇺🇿 UZ"])
+async def set_language(message: types.Message):
+    mapping = {
+        "🇷🇺 RU": "ru",
+        "🇺🇸 EN": "en",
+        "🇺🇿 UZ": "uz"
+    }
+    user_lang[message.from_user.id] = mapping[message.text]
+    await message.answer("✅ Til saqlandi. Endi matn yuboring.")
 
 
 @router.message(Command('start'))

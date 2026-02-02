@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-01-30 20:02+0500\n"
-"PO-Revision-Date: 2026-01-30 19:36+0500\n"
+"POT-Creation-Date: 2026-01-31 20:36+0500\n"
+"PO-Revision-Date: 2026-01-31 20:36+0500\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ru\n"
 "Language-Team: ru <LL@li.org>\n"
@@ -21,53 +21,53 @@ msgstr ""
 
 #: handlers/start.py:18
 msgid "🌏 Please select the language that you want"
-msgstr "🌏 Пожалуйста, выберите язык, который вы хотите использовать"
+msgstr ""
 
 #: handlers/start.py:22
 msgid "Hello welcome back, "
-msgstr "Здравствуйте, с возвращением, "
+msgstr ""
 
-#: handlers/start.py:30
+#: handlers/start.py:33
 msgid "Please enter your full name"
-msgstr "Пожалуйста, введите ваше полное имя"
+msgstr ""
 
-#: handlers/start.py:39
+#: handlers/start.py:42
 msgid "👇 Please enter your phone number by button on the below"
-msgstr "👇 Пожалуйста, введите ваш номер телефона с помощью кнопки ниже"
+msgstr ""
 
-#: handlers/start.py:48
+#: handlers/start.py:51
 msgid "👇 Please enter your location by button on the below"
-msgstr "👇 Пожалуйста, укажите ваше местоположение с помощью кнопки ниже"
-
-#: handlers/start.py:62
-msgid "✅ Successfully registered"
-msgstr "✅ Вы успешно зарегистрированы"
+msgstr ""
 
 #: handlers/start.py:65
+msgid "✅ Successfully registered"
+msgstr ""
+
+#: handlers/start.py:68
 msgid "❌ Something went wrong, please try again later"
-msgstr "❌ Что-то пошло не так, пожалуйста, попробуйте позже"
+msgstr ""
 
 #: keybaords/default/user.py:7
 msgid "☎️ Share phone number"
-msgstr "☎️ Поделиться номером телефона"
+msgstr ""
 
 #: keybaords/default/user.py:15
 msgid "📍 Share my location"
-msgstr "📍 Поделиться местоположением"
+msgstr ""
 
 #: keybaords/default/user.py:24
 msgid "🎓 Courses"
-msgstr "🎓 Курсы"
+msgstr ""
 
 #: keybaords/default/user.py:25
 msgid "🎉 Events"
-msgstr "🎉 Мероприятия"
+msgstr ""
 
 #: keybaords/default/user.py:28
 msgid "☎️ Contacts"
-msgstr "☎️ Контакты"
+msgstr ""
 
 #: keybaords/default/user.py:29
 msgid "⚙️ Settings"
-msgstr "⚙️ Настройки"
+msgstr ""
 

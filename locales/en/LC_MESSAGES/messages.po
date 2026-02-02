@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-01-30 20:02+0500\n"
-"PO-Revision-Date: 2026-01-30 19:36+0500\n"
+"POT-Creation-Date: 2026-01-31 20:36+0500\n"
+"PO-Revision-Date: 2026-01-31 20:36+0500\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
 "Language-Team: en <LL@li.org>\n"
@@ -26,23 +26,23 @@ msgstr ""
 msgid "Hello welcome back, "
 msgstr ""
 
-#: handlers/start.py:30
+#: handlers/start.py:33
 msgid "Please enter your full name"
 msgstr ""
 
-#: handlers/start.py:39
+#: handlers/start.py:42
 msgid "👇 Please enter your phone number by button on the below"
 msgstr ""
 
-#: handlers/start.py:48
+#: handlers/start.py:51
 msgid "👇 Please enter your location by button on the below"
 msgstr ""
 
-#: handlers/start.py:62
+#: handlers/start.py:65
 msgid "✅ Successfully registered"
 msgstr ""
 
-#: handlers/start.py:65
+#: handlers/start.py:68
 msgid "❌ Something went wrong, please try again later"
 msgstr ""
 
