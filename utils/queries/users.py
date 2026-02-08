@@ -52,3 +52,23 @@ async def update_user(data: dict, message: types.Message) -> bool | None:
     except Exception as e:
         logger.error(msg=e)
         return None
+
+
+async def list_users(limit: int = 50):
+    try:
+        query = "SELECT * FROM users ORDER BY created_at DESC LIMIT %s"
+        params = (limit,)
+        return execute_query(query=query, params=params, fetch="all")
+    except Exception as e:
+        logger.error(msg=e)
+        return None
+
+
+async def delete_user(chat_id: int):
+    try:
+        query = "DELETE FROM users WHERE chat_id = %s"
+        params = (chat_id,)
+        return execute_query(query=query, params=params)
+    except Exception as e:
+        logger.error(msg=e)
+        return None

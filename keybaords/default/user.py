@@ -22,6 +22,7 @@ async def user_main_menu(_):
         keyboard=[
             [
                 KeyboardButton(text=_("🎓 Courses")),
+                KeyboardButton(text=_("📚 My courses")),
                 KeyboardButton(text=_("🎉 Events")),
             ],
             [
@@ -29,4 +30,28 @@ async def user_main_menu(_):
                 KeyboardButton(text=_("⚙️ Settings")),
             ]
         ], resize_keyboard=True
+    )
+
+
+async def admin_main_menu(_):
+    """
+    Admin menu adds management shortcuts to the base user menu.
+    """
+    return ReplyKeyboardMarkup(
+        keyboard=[
+            [
+                KeyboardButton(text=_("🎓 Courses")),
+                KeyboardButton(text=_("📚 My courses")),
+                KeyboardButton(text=_("🎉 Events")),
+            ],
+            [
+                KeyboardButton(text=_("☎️ Contacts")),
+                KeyboardButton(text=_("⚙️ Settings")),
+            ],
+            [
+                KeyboardButton(text=_("➕ Add course")),
+                KeyboardButton(text=_("👥 Users")),
+            ]
+        ],
+        resize_keyboard=True
     )
